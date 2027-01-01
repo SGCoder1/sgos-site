@@ -83,7 +83,7 @@ export default function Home() {
         </div>
       </main>
       <footer className={styles.footer}>
-        Copyright (c) SGCoder1 2026-2027. COSMOS is a third-party library licensed under the BSD-3 Clause. Copyright is reserved to its organization and contributors.      </footer>
+        Copyright (c) SGCoder1 2027. COSMOS is a third-party library licensed under the BSD-3 Clause. Copyright is reserved to its organization and contributors.      </footer>
     </div>
   );
 }
