@@ -115,8 +115,13 @@ a.secondary {
   border-color: var(--button-secondary-border);
 }
 
-.mini-break {
-  margin: 10px;
+.ibox {
+  border-top: 2px solid #1ac6ff;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 8px 0;
+  max-width: 440px;
+  width: fit-content;
 }
 
 /* Enable hover only on non-touch devices */

@@ -8,6 +8,11 @@ const spaceGrotesk = Space_Grotesk({
   weight: ['700'],
 });
 
+const spaceGroteskLight = Space_Grotesk({
+  subsets: ['latin'],
+  weight: ['600'],
+});
+
 function CsColoredText({ color, children }: { color: string; children: React.ReactNode }) {
   return <span style={{ color }}>{children}</span>
 }
@@ -26,7 +31,7 @@ export default function Home() {
             <CsColoredText color="#e1a117">userland</CsColoredText>.
           </h1>
         </div>
-        <br /> 
+        <br />
         <br />
         <div style={{ display: "flex" }}>
           <Link className={styles['git-dwn-btn']} href="https://github.com/SGCoder1/SGOS/releases/latest/download/SGOS-x64.iso">
@@ -50,14 +55,31 @@ export default function Home() {
 
         <hr className={styles['content-divider']} />
 
-        <div className={`${styles.title} ${spaceGrotesk.className}`}>
-          <h2>
+        <div className={`${styles.title} ${spaceGroteskLight.className}`}>
+          <h2 className={spaceGrotesk.className}>
             <CsColoredText color="#94e83f">FEATURED INTERNALS</CsColoredText>
           </h2>
-          <div className={styles['mini-break']}></div>
-          <p style={{ fontSize: "12pt" }}>
-            Not much yet, but includes native ELF execution. No runtime, purely optimized.
-          </p>
+          <div style={{ height: "12px" }}></div>
+          <div style={{ display: "inline-flex", flexDirection: "row", gap: "12px" }}>
+            <div className={styles.ibox} style={{ fontSize: "20pt" }}>
+              <CsColoredText color="#1ac6ff">C#</CsColoredText>
+              <p style={{ fontSize: "10pt", opacity: 0.85 }}>
+                The core language that makes the OS possible.
+              </p>
+            </div>
+            <div className={styles.ibox} style={{ fontSize: "20pt" }}>
+              <CsColoredText color="#1ac6ff">ELF Execution</CsColoredText>
+              <p style={{ fontSize: "10pt", opacity: 0.85 }}>
+                A common Unix format used for the OS. Pushes userland faster than the others.
+              </p>
+            </div>
+            <div className={styles.ibox} style={{ fontSize: "20pt" }}>
+              <CsColoredText color="#1ac6ff">Graphics</CsColoredText>
+              <p style={{ fontSize: "10pt", opacity: 0.85 }}>
+                Modernized graphics handling. Boosted as the SDK and the OS evolve.  
+              </p>
+            </div>
+          </div>
         </div>
       </main>
       <footer className={styles.footer}>
