@@ -19,7 +19,6 @@
 }
 
 .main {
-  display: flex;
   flex: 1;
   width: 100%;
   max-width: 800px;
@@ -30,58 +29,80 @@
   padding: 120px 60px;
 }
 
-.intro {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
-  gap: 24px;
+.section {
+  font-size: 8px;
 }
 
-.intro h1 {
-  max-width: 320px;
-  font-size: 40px;
-  font-weight: 600;
-  line-height: 48px;
-  letter-spacing: -2.4px;
-  text-wrap: balance;
-  color: var(--text-primary);
+.title, .subtitle {
+  display: inline;
 }
 
-.intro p {
-  max-width: 440px;
-  font-size: 18px;
-  line-height: 32px;
-  text-wrap: balance;
-  color: var(--text-secondary);
+.title {
+  font-size: 18pt;
+  max-width: fit-content;
 }
 
-.intro a {
-  font-weight: 500;
-  color: var(--text-primary);
+.title h1 h2 {
+  font-weight: bolder;
 }
 
-.ctas {
-  display: flex;
-  flex-direction: row;
-  width: 100%;
-  max-width: 440px;
-  gap: 16px;
-  font-size: 14px;
+.title h2 {
+  font-size: 14pt;
 }
 
-.ctas a {
-  display: flex;
-  justify-content: center;
+.subtitle {
+  opacity: 0.78
+}
+
+.link {
+  color: #1ac6ff;
+}
+
+.git-src-btn, .git-dwn-btn { /* Buttons */
+  gap: 10px;
   align-items: center;
-  height: 40px;
-  padding: 0 16px;
-  border-radius: 128px;
   border: 1px solid transparent;
-  transition: 0.2s;
+  border-radius: 128px;
   cursor: pointer;
+  display: flex;
+  height: 40px;
+  justify-content: center;
+  margin: 4px;
+  padding: 0 16px;
   width: fit-content;
-  font-weight: 500;
+  max-width: 440px;
+}
+
+.git-dwn-btn {
+  background-color: #000;
+  border-color: #383838;
+}
+
+.git-src-btn {
+  color: #000;
+  background-color: #ffffff;
+  border-color: #383838;
+}
+
+.content-divider {
+  border-top: 1px solid #333333;
+  margin: 20px auto;
+  width: 100%;  
+}
+
+.header, .footer {
+  padding-top: 24px;
+  padding-left: 80px;
+  width: 100%;
+  display: block;
+  text-align: left;
+  justify-content: start;
+  align-items: start;
+}
+
+.footer {
+  padding-bottom: 24px;
+  font-size: 8pt;
 }
 
 a.primary {
@@ -92,6 +113,10 @@ a.primary {
 
 a.secondary {
   border-color: var(--button-secondary-border);
+}
+
+.mini-break {
+  margin: 10px;
 }
 
 /* Enable hover only on non-touch devices */
@@ -147,4 +172,8 @@ a.secondary {
   background: color-mix(in srgb, currentColor 8%, transparent);
   padding: 0.1em 0.4em;
   border-radius: 6px;
+}
+
+.osnamecol {
+  color: #94e83f;
 }
